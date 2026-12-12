@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Subtitle Edit</title>
+<meta name="claude:search" content="A step-by-step setup guide for installing the free subtitle editor Subtitle Edit on Windows or Mac laptops and preparing a short video clip for class. Readers pick their system, tap download buttons, tick off steps, then confirm a final checklist that celebrates with confetti. Red and white, with an illustration of a video player, waveform and subtitle line. Also called an install guide or class prep checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141212);--ink:light-dark(#1a1515,#f3eeee);--soft:light-dark(#5f5757,#b3a9a9);--panel:light-dark(#f6f1f1,#1f1b1b);--line:light-dark(#e6dcdc,#352d2d);--red:light-dark(#ce2222,#ff5a52);--redbg:#ce2222;--film:#1a1616}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(24px,3.5vw,32px)}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1040px;margin-inline:auto}
+a{color:var(--red)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--redbg);color:#fff}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(34px,5.5vw,52px);font-weight:800}
+.hero p{font-size:17px;max-width:34em;margin:14px 0 0;color:#ffe9e7}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.meta span{background:rgba(255,255,255,.16);padding:5px 12px;border-radius:99px;font-size:14px}
+.screen{background:var(--film);border-radius:14px;padding:12px;box-shadow:0 18px 40px rgba(60,0,0,.35)}
+.screen svg{display:block;width:100%;height:auto}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+ <div class="wrap hgrid">
+  <div>
+   <h1>Get Subtitle Edit ready for class</h1>
+   <p>Install the program, prepare a short video clip, then tick the final checklist. It takes about 15 minutes.</p>
+   <div class="meta"><span>Free and open source</span><span>Version 5.4</span><span>Windows 10/11 or macOS</span></div>
+  </div>
+  <div class="screen" aria-hidden="true">
+   <svg viewBox="0 0 480 300">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2e4a"/><stop offset="1" stop-color="#e98a5c"/></linearGradient></defs>
+    <rect x="0" y="0" width="480" height="190" rx="6" fill="url(#sky)"/>
+    <circle cx="350" cy="120" r="34" fill="#ffd9a8" opacity=".9"/>
+    <path d="M0 150 Q80 110 160 140 T320 135 T480 130 V190 H0Z" fill="#4a3346"/>
+    <path d="M0 170 Q120 140 240 165 T480 160 V190 H0Z" fill="#2a1d26"/>
+    <rect x="110" y="150" width="260" height="28" rx="4" fill="rgba(0,0,0,.6)"/>
+    <text x="240" y="169" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="14">Where were you last night?</text>
+    <rect x="0" y="200" width="480" height="56" rx="4" fill="#0f0c0c"/>
+    <g fill="#f2e6e6" id="wave"></g>
+    <rect x="150" y="200" width="120" height="56" fill="rgba(206,34,34,.35)" stroke="#ff5a52"/>
+    <line x1="205" y1="200" x2="205" y2="256" stroke="#fff" stroke-width="2"/>
+    <rect x="0" y="264" width="480" height="14" rx="3" fill="#2c2626"/>
+    <rect x="0" y="264" width="205" height="14" rx="3" fill="#ce2222"/>
+    <text x="0" y="297" fill="#b3a9a9" font-family="Inter,sans-serif" font-size="11">00:01:12,480 --&gt; 00:01:14,920</text>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<style>
+.pick{background:var(--panel)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.tabs button{font:600 16px Inter,sans-serif;min-height:48px;padding:10px 22px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{border-color:var(--redbg);background:var(--redbg);color:#fff}
+.hint{color:var(--soft);font-size:14px;margin:10px 0 0}
+.prog{margin-top:18px;display:flex;align-items:center;gap:12px;font-size:14px;color:var(--soft)}
+.bar{flex:1;max-width:320px;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--red);transition:width .3s}
+</style>
+<section class="band pick">
+ <div class="wrap">
+  <h2>Which laptop do you have?</h2>
+  <div class="tabs" role="tablist">
+   <button id="tab-win" role="tab" aria-selected="true" aria-controls="win">Windows</button>
+   <button id="tab-mac" role="tab" aria-selected="false" aria-controls="mac">Mac</button>
+  </div>
+  <p class="hint" id="detect"></p>
+  <div class="prog"><div class="bar"><i id="fill"></i></div><span id="count">0 of 4 steps done</span></div>
+ </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.step.done{border-color:var(--red);background:var(--panel)}
+.step.done h3{text-decoration:line-through;text-decoration-color:var(--red)}
+.chk{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--soft);font:800 18px Outfit,sans-serif;cursor:pointer;display:grid;place-items:center}
+.done .chk{background:var(--redbg);border-color:var(--redbg);color:#fff}
+.step h3{font-size:21px;font-weight:600;margin-top:9px}
+.step p{margin:8px 0 0;max-width:62ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.dl{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:10px;background:var(--redbg);color:#fff;font-weight:600;text-decoration:none}
+.dl.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.dl svg{width:18px;height:18px}
+.note{margin-top:12px;padding:12px 14px;border-radius:10px;background:var(--panel);font-size:15px}
+.done .note{background:var(--bg)}
+.file{font:600 14px ui-monospace,Menlo,Consolas,monospace;background:var(--panel);padding:2px 6px;border-radius:5px;overflow-wrap:anywhere}
+.done .file{background:var(--bg)}
+[hidden]{display:none!important}
+</style>
+<main class="band">
+ <div class="wrap">
+
+  <ol class="steps" id="win" role="tabpanel" aria-labelledby="tab-win">
+   <li class="step" data-k="w1">
+    <button class="chk" aria-label="Mark step 1 done">1</button>
+    <div>
+     <h3>Install the .NET 10 Desktop Runtime</h3>
+     <p>Subtitle Edit is built on Microsoft .NET, and it can ask for it the first time it opens. Installing it first saves you that detour. Run the file, click <b>Install</b>, then <b>Close</b>.</p>
+     <div class="btns">
+      <a class="dl" href="https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-10.0.16-windows-x64-installer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg>Download .NET Desktop Runtime</a>
+      <a class="dl alt" href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0">All .NET 10 downloads</a>
+     </div>
+     <div class="note">You need the <b>Desktop Runtime</b>, not the SDK (the SDK is for programmers). If the installer says it's already installed or offers <b>Repair</b>, you're fine: just close it.</div>
+    </div>
+   </li>
+   <li class="step" data-k="w2">
+    <button class="chk" aria-label="Mark step 2 done">2</button>
+    <div>
+     <h3>Download Subtitle Edit</h3>
+     <p>This button downloads the installer, <span class="file">SubtitleEdit-Windows-x64-Setup.exe</span>, straight from the official GitHub page.</p>
+     <div class="btns">
+      <a class="dl" href="https://github.com/SubtitleEdit/subtitleedit/releases/latest/download/SubtitleEdit-Windows-x64-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg>Download for Windows</a>
+      <a class="dl alt" href="https://github.com/SubtitleEdit/subtitleedit/releases/latest">Open the release page</a>
+     </div>
+     <div class="note">If the button doesn't work, open the release page, scroll down to <b>Assets</b> and click the file ending in <span class="file">Setup.exe</span>.</div>
+    </div>
+   </li>
+   <li class="step" data-k="w3">
+    <button class="chk" aria-label="Mark step 3 done">3</button>
+    <div>
+     <h3>Run the installer</h3>
+     <p>Open the file from your Downloads folder and click <b>Next</b> through each screen, keeping the default settings, then <b>Install</b> and <b>Finish</b>.</p>
+     <div class="note">If a blue box says <b>"Windows protected your PC"</b>, click <b>More info</b>, then <b>Run anyway</b>. That message appears for many free programs.</div>
+    </div>
+   </li>
+   <li class="step" data-k="w4">
+    <button class="chk" aria-label="Mark step 4 done">4</button>
+    <div>
+     <h3>Open it and allow the video player</h3>
+     <p>Start Subtitle Edit from the Start menu. The first time you open a video, it may offer to download <b>mpv</b> (the video player) or <b>FFmpeg</b> (for the audio waveform). Click <b>Yes</b> or <b>Download</b> each time. Without them you won't see the video or the waveform.</p>
+    </div>
+   </li>
+  </ol>
+
+  <ol class="steps" id="mac" role="tabpanel" aria-labelledby="tab-mac" hidden>
+   <li class="step" data-k="m1">
+    <button class="chk" aria-label="Mark step 1 done">1</button>
+    <div>
+     <h3>Check which chip your Mac has</h3>
+     <p>Click the Apple menu at the top left, then <b>About This Mac</b>. Look at the line called <b>Chip</b> or <b>Processor</b>.</p>
+     <div class="note">It says <b>Apple M1, M2, M3 or M4</b>: use the first button in step 2.<br>It says <b>Intel</b>: use the second button.</div>
+    </div>
+   </li>
+   <li class="step" data-k="m2">
+    <button class="chk" aria-label="Mark step 2 done">2</button>
+    <div>
+     <h3>Download Subtitle Edit</h3>
+     <p>Pick the button that matches your chip.</p>
+     <div class="btns">
+      <a class="dl" href="https://github.com/SubtitleEdit/subtitleedit/releases/latest/download/SubtitleEdit-macOS-ARM64.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg>Apple M chip</a>
+      <a class="dl" href="https://github.com/SubtitleEdit/subtitleedit/releases/latest/download/SubtitleEdit-macOS-x64.dmg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg>Intel chip</a>
+      <a class="dl alt" href="https://github.com/SubtitleEdit/subtitleedit/releases/latest">Open the release page</a>
+     </div>
+    </div>
+   </li>
+   <li class="step" data-k="m3">
+    <button class="chk" aria-label="Mark step 3 done">3</button>
+    <div>
+     <h3>Drag it into Applications</h3>
+     <p>Open the downloaded <span class="file">.dmg</span> file. In the window that appears, drag <b>Subtitle Edit</b> onto the <b>Applications</b> folder.</p>
+    </div>
+   </li>
+   <li class="step" data-k="m4">
+    <button class="chk" aria-label="Mark step 4 done">4</button>
+    <div>
+     <h3>Open it</h3>
+     <p>Open Subtitle Edit from your Applications folder or Launchpad. The Mac version already includes the video player and FFmpeg, and you don't need to install .NET.</p>
+    </div>
+   </li>
+  </ol>
+
+ </div>
+</main>
+
+<style>
+.clip{background:var(--film);color:#f3eeee}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.clip h2{color:#fff}
+.clip p{margin:12px 0 0;max-width:60ch;color:#ddd3d3}
+.clip .lead{font-size:18px;color:#fff}
+.kinds{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.kinds span{border:1px solid #4a3e3e;padding:6px 14px;border-radius:99px;font-size:15px}
+.len{margin-top:22px}
+.len .row{display:flex;justify-content:space-between;font-size:14px;color:#b3a9a9}
+.len .track{position:relative;height:14px;border-radius:99px;background:#2c2626;margin-top:6px}
+.len .ok{position:absolute;inset-block:0;left:25%;width:50%;border-radius:99px;background:#ce2222}
+.len .stretch{position:absolute;inset-block:0;left:10%;width:80%;border-radius:99px;background:rgba(206,34,34,.3)}
+.tips{display:grid;gap:12px}
+.tips div{background:#241e1e;border-radius:12px;padding:16px}
+.tips h3{font-size:18px;font-weight:600;color:#fff}
+.tips p{font-size:15px;margin-top:6px}
+kbd{font:600 13px ui-monospace,Menlo,Consolas,monospace;background:#3a3131;color:#fff;padding:2px 6px;border-radius:5px;white-space:nowrap}
+@media(max-width:760px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band clip" id="clip">
+ <div class="wrap cgrid">
+  <div>
+   <h2>Bring a short video clip to subtitle</h2>
+   <p class="lead">Pick anything you'd enjoy working on in class: a meme, a movie scene, an anime moment, a music video, a YouTuber, an ad.</p>
+   <div class="kinds"><span>Meme</span><span>Movie scene</span><span>Anime</span><span>TV show</span><span>Music video</span><span>Anything with speech</span></div>
+   <div class="len" aria-label="Clip length: about 1 to 2 minutes, flexible">
+    <div class="track"><span class="stretch"></span><span class="ok"></span></div>
+    <div class="row"><span>30 sec</span><span><b style="color:#fff">1–2 minutes is ideal</b></span><span>3 min</span></div>
+   </div>
+   <p>The length is flexible, so a bit shorter or longer is fine. Choose something with people talking, since that's what we'll subtitle.</p>
+  </div>
+  <div class="tips">
+   <div><h3>Save it as a video file</h3><p>MP4 works best. Put it somewhere easy to find, like your Desktop, and give it a simple name such as <span class="file" style="background:#3a3131">my-clip.mp4</span>.</p></div>
+   <div><h3>No ready file? Record your screen</h3><p>Windows 11: press <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> (Snipping Tool) and choose the area. Windows 10: press <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>R</kbd> to record the current window. Mac: press <kbd>Shift</kbd> + <kbd>Cmd</kbd> + <kbd>5</kbd> and pick <b>Record Selected Portion</b>. Make sure the sound is recorded too.</p></div>
+   <div><h3>Avoid clips with subtitles burned in</h3><p>If you can, pick a version without on-screen subtitles, so ours don't sit on top of someone else's.</p></div>
+   <div><h3>Test it</h3><p>Drag the clip into Subtitle Edit. If you can see the picture and hear the sound, you're ready.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.final{background:var(--panel)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.final p{margin:12px 0 0;max-width:50ch}
+.list{display:grid;gap:10px}
+.list label{display:flex;align-items:center;gap:14px;min-height:56px;padding:12px 16px;border-radius:12px;background:var(--bg);border:2px solid var(--line);cursor:pointer;font-weight:600}
+.list label:has(input:checked){border-color:var(--red)}
+.list input{appearance:none;flex:none;width:26px;height:26px;border-radius:7px;border:2px solid var(--soft);margin:0;display:grid;place-items:center;cursor:pointer}
+.list input:checked{background:var(--redbg);border-color:var(--redbg)}
+.list input:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.submit{margin-top:16px;width:100%;min-height:56px;border:0;border-radius:12px;background:var(--redbg);color:#fff;font:800 19px Outfit,sans-serif;cursor:pointer}
+.submit:hover{filter:brightness(1.08)}
+#msg{margin-top:12px;font-size:15px;color:var(--red);min-height:1.5em}
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:20px}
+.qa div{background:var(--bg);border-radius:12px;padding:16px}
+.qa h3{font-size:17px;font-weight:600}
+.qa p{margin:6px 0 0;font-size:15px}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band final" id="check">
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <h2>Final checklist</h2>
+    <p>Tick everything that's true, then press <b>I'm ready</b>.</p>
+    <div class="qa">
+     <div><h3>It won't start on Windows</h3><p>Subtitle Edit needs Windows 10 version 22H2 or newer, fully updated. Run <b>Windows Update</b>, restart, and reinstall the .NET Desktop Runtime.</p></div>
+     <div><h3>It won't start on a Mac</h3><p>It needs macOS 12 or newer on Intel, or macOS 13 or newer on an M chip. Check you downloaded the file for your chip.</p></div>
+     <div><h3>No video or no waveform</h3><p>On Windows, open the clip again and accept the mpv and FFmpeg downloads when it asks.</p></div>
+    </div>
+   </div>
+   <form id="form">
+    <div class="list" id="list"></div>
+    <button class="submit" type="submit">I'm ready</button>
+    <div id="msg" aria-live="polite"></div>
+   </form>
+  </div>
+ </div>
+</section>
+
+<style>
+#party{position:fixed;inset:0;pointer-events:none;z-index:20}
+.over{position:fixed;inset:0;z-index:21;display:grid;place-items:center;padding:16px;background:rgba(20,10,10,.55)}
+.card{position:relative;max-width:480px;width:100%;background:var(--bg);color:var(--ink);border-radius:20px;padding:clamp(24px,5vw,40px);text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.35);border-top:10px solid var(--redbg)}
+.card .logo{width:72px;height:72px;margin:0 auto 16px;border-radius:16px;background:var(--redbg);color:#fff;display:grid;place-items:center;font:800 30px Outfit,sans-serif;letter-spacing:-1px}
+.card h2{font-size:clamp(30px,6vw,42px);color:var(--red)}
+.card p{margin:12px 0 0;font-size:17px}
+.card button{margin-top:22px;min-height:48px;padding:10px 26px;border-radius:10px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 16px Inter,sans-serif;cursor:pointer}
+</style>
+<canvas id="party" aria-hidden="true"></canvas>
+<div class="over" id="over" hidden role="dialog" aria-modal="true" aria-labelledby="yay">
+ <div class="card">
+  <div class="logo">SE</div>
+  <h2 id="yay">Congratulations!</h2>
+  <p>You're all set up. Thank you for getting everything ready.</p>
+  <p><b>We look forward to subtitling together in class!</b></p>
+  <button id="close">Close</button>
+ </div>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+let s='';for(let i=0;i<120;i++){const h=4+Math.abs(Math.sin(i*.37)*Math.cos(i*.11))*36+(i%7)*1.2;s+=`<rect x="${i*4}" y="${228-h/2}" width="2.4" height="${h}"/>`}
+$('wave').innerHTML=s;
+
+let saved={};try{saved=JSON.parse(localStorage.getItem('se-steps')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('se-steps',JSON.stringify(saved))}catch(e){}};
+const tabs={win:$('tab-win'),mac:$('tab-mac')};
+
+const items={
+ win:[['c-net','.NET Desktop Runtime is installed'],['c-se','Subtitle Edit is installed and opens'],['c-player','I accepted the mpv / FFmpeg downloads'],['c-clip','My video clip is saved where I can find it'],['c-test','The clip plays in Subtitle Edit with sound']],
+ mac:[['c-se','Subtitle Edit is in Applications and opens'],['c-clip','My video clip is saved where I can find it'],['c-test','The clip plays in Subtitle Edit with sound']]
+};
+function renderList(){
+ const os=saved.os||'win';
+ $('list').innerHTML=items[os].map(([id,t])=>`<label for="${id}"><input type="checkbox" id="${id}"${saved[id]?' checked':''}>${t}</label>`).join('');
+ $('list').querySelectorAll('input').forEach(i=>i.onchange=()=>{saved[i.id]=i.checked;save();$('msg').textContent=''});
+}
+function count(){
+ const all=$(saved.os||'win').querySelectorAll('.step'),n=[...all].filter(x=>x.classList.contains('done')).length;
+ $('fill').style.width=(n/all.length*100)+'%';
+ $('count').textContent=n===all.length?'Installed. Now prepare your clip below.':`${n} of ${all.length} steps done`;
+}
+function show(os){
+ for(const k in tabs){tabs[k].setAttribute('aria-selected',k===os);$(k).hidden=k!==os}
+ saved.os=os;save();count();renderList();
+}
+tabs.win.onclick=()=>show('win');tabs.mac.onclick=()=>show('mac');
+
+document.querySelectorAll('.step').forEach(st=>{
+ const k=st.dataset.k,b=st.querySelector('.chk'),num=b.textContent;
+ const set=v=>{st.classList.toggle('done',v);b.textContent=v?'✓':num;b.setAttribute('aria-pressed',v)};
+ set(!!saved[k]);
+ b.onclick=()=>{saved[k]=!saved[k];set(saved[k]);save();count()};
+});
+
+const ua=navigator.userAgent,isMac=/Macintosh|Mac OS X/.test(ua);
+if(!saved.os&&/Windows|Macintosh/.test(ua))$('detect').textContent=`Looks like you're on ${isMac?'a Mac':'Windows'}, so that's selected.`;
+show(saved.os||(isMac?'mac':'win'));
+
+const cv=$('party'),cx=cv.getContext('2d');let bits=[],raf=0;
+const cols=['#ce2222','#ff5a52','#ffffff','#1a1515','#ffb3ad','#f2c94c'];
+function burst(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio;cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+ bits=[];
+ for(let i=0;i<220;i++){const fromL=i%2===0;bits.push({x:fromL?-10:innerWidth+10,y:innerHeight*.7,vx:(fromL?1:-1)*(4+Math.random()*9),vy:-(9+Math.random()*12),r:Math.random()*6.28,vr:(Math.random()-.5)*.3,w:6+Math.random()*7,h:4+Math.random()*6,c:cols[i%cols.length]})}
+ cancelAnimationFrame(raf);const t0=performance.now();
+ const tick=t=>{
+  cx.clearRect(0,0,innerWidth,innerHeight);
+  for(const b of bits){b.vy+=.32;b.vx*=.99;b.x+=b.vx;b.y+=b.vy;b.r+=b.vr;cx.save();cx.translate(b.x,b.y);cx.rotate(b.r);cx.fillStyle=b.c;cx.fillRect(-b.w/2,-b.h/2,b.w,b.h*Math.abs(Math.cos(b.r*2)));cx.restore()}
+  if(t-t0<4500)raf=requestAnimationFrame(tick);else cx.clearRect(0,0,innerWidth,innerHeight);
+ };
+ raf=requestAnimationFrame(tick);
+}
+
+$('form').onsubmit=e=>{
+ e.preventDefault();
+ const boxes=[...$('list').querySelectorAll('input')],left=boxes.filter(b=>!b.checked);
+ if(left.length){$('msg').textContent=`Almost there: ${left.length} item${left.length>1?'s':''} still to tick.`;left[0].focus();return}
+ $('msg').textContent='';$('over').hidden=false;$('close').focus();burst();
+};
+$('close').onclick=()=>{$('over').hidden=true};
+$('over').onclick=e=>{if(e.target===$('over'))$('over').hidden=true};
+addEventListener('keydown',e=>{if(e.key==='Escape')$('over').hidden=true});
+}
+</script>
+</body>
+</html>
